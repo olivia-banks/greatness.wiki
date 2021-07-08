@@ -1,3 +1,3 @@
 # Thank you for using greatness!
 ##  Questions?
-### File a PR! Please! I want attention!
+### File an issue! Please! I want attention!
