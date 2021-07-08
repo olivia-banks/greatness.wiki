@@ -7,6 +7,7 @@
 * `-h`, Print help information.
 * `--ignore-root-check`, Allow to run as root.
 * `-V`, Print version information.
+* `-v`, Print everything greatness is doing: verbose.
 
 ## Subcommands
 ### Init
