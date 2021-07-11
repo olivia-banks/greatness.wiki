@@ -35,7 +35,7 @@ Lets also assume I want to keep tabs on a person named Astrid Greenwood, but I d
 *~/.greatness/scripts/names.lua*
 ```lua
 function process(data, filename)
-    if string.find(data, 'COMMENT: Managed by Greatness!')
+    if string.find(data, 'COMMENT: Managed by Greatness!') then
         data = 'COMMENT: Managed by Greatness!\n\n' .. data
     end
 
