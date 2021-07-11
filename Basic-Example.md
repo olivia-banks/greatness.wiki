@@ -76,12 +76,17 @@ great pack
 ```
 
 ## Pushing
-In order to do any git actions, it is recomended you use
+In order to commit, it is recomended you use
 ```bash
 great prompt
 ```
-
-From there, run git commands as normal. Keep in mind that `great pack` automically commits. All you need to do is set up a remote and push! This may be automated in the future.
+From there, run git commands as normal. All you need to do is set up a remote and push! This may be automated in the future. Other wise, you can add, set your origin, and push like so:
+```bash
+great git add
+great git remote yourgithub/repo origin
+great prompt # Then do git commit
+great push
+```
 
 ## Updating
 Simply go back into the prompt:
