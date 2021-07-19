@@ -91,7 +91,7 @@ great push
 ## Updating
 Simply go back into the prompt:
 ```bash
-greatness prompt
+great prompt
 ```
 
 Then do:
